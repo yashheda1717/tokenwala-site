@@ -37,3 +37,6 @@
   Content-Type: application/json
 /.well-known/assetlinks.json
   Content-Type: application/json
+
+/events/*
+  Content-Security-Policy: default-src 'self'; img-src 'self' data: https://vdglfbvmahbcawrjuuzh.supabase.co; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self' https://vdglfbvmahbcawrjuuzh.supabase.co; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
