@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<script>(function(){var p=location.pathname;var a=p.match(/^\/app(\/.+)$/);if(a&&!/\.[a-z0-9]+$/i.test(a[1])){location.replace('/app/#'+a[1].replace(/\/$/,'')+location.search);return;}if(/^\/(w|organizer|admin|signin)(\/|$)/.test(p)){location.replace('/app/#'+p.replace(/\/$/,'')+location.search);}})();</script>
+<script>(function(){var p=location.pathname;var q=p.match(/^\/q\/([0-9a-f]{32})\/?$/i);if(q){location.replace('/q/?t='+q[1]);return;}var a=p.match(/^\/app(\/.+)$/);if(a&&!/\.[a-z0-9]+$/i.test(a[1])){location.replace('/app/#'+a[1].replace(/\/$/,'')+location.search);return;}if(/^\/(w|organizer|admin|signin)(\/|$)/.test(p)){location.replace('/app/#'+p.replace(/\/$/,'')+location.search);}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Page not found · Tokenwala</title>
@@ -34,6 +34,7 @@
       <li><a href="/#organizers">Organizers</a></li>
       <li><a href="/events/">Events</a></li>
       <li><a href="/pricing.html">Pricing</a></li>
+      <li><a href="/enquiry.html">Get a price</a></li>
       <li><a href="/#faq">FAQ</a></li>
     </ul>
     <div class="nav__end">
@@ -68,7 +69,7 @@
     </div>
     <div>
       <h2>Product</h2>
-      <ul><li><a href="/#how">How it works</a></li><li><a href="/#features">Features</a></li><li><a href="/events/">Events</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/organizer">Organizer sign-in</a></li></ul>
+      <ul><li><a href="/#how">How it works</a></li><li><a href="/#features">Features</a></li><li><a href="/events/">Events</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/enquiry.html">Get a price</a></li><li><a href="/organizer">Organizer sign-in</a></li></ul>
     </div>
     <div>
       <h2>Company</h2>
@@ -85,5 +86,7 @@
   </div>
 </footer>
 <script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/api.js" defer></script>
+<script src="/assets/js/tikku.js" defer></script>
 </body>
 </html>

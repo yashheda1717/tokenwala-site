@@ -23,4 +23,5 @@
   <url><loc>https://tokenwala.co/organizer-terms.html</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://tokenwala.co/stall-terms.html</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://tokenwala.co/events/</loc><changefreq>daily</changefreq></url>
+  <url><loc>https://tokenwala.co/enquiry.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

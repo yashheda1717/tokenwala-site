@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Get a price for your event · Tokenwala</title>
+<meta name="description" content="Tell us your stalls, visitors and days and see an instant Tokenwala price for your mela, fair, fest or canteen. Ask for a formal quotation in one step.">
+<link rel="canonical" href="https://tokenwala.co/enquiry.html">
+<meta name="theme-color" content="#1B0B16">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tokenwala">
+<meta property="og:title" content="Get a price for your event · Tokenwala">
+<meta property="og:description" content="Tell us your stalls, visitors and days and see an instant Tokenwala price for your mela, fair, fest or canteen. Ask for a formal quotation in one step.">
+<meta property="og:image" content="https://tokenwala.co/assets/og/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="nav__logo" href="/" aria-label="Tokenwala home"><img src="/assets/brand/lockup-horizontal-on-ink.svg" alt="Tokenwala" width="160" height="30"></a>
+    <ul class="nav__links" id="nav-links">
+      <li><a href="/#how">How it works</a></li>
+      <li><a href="/#features">Features</a></li>
+      <li><a href="/#organizers">Organizers</a></li>
+      <li><a href="/events/">Events</a></li>
+      <li><a href="/pricing.html">Pricing</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+    </ul>
+    <div class="nav__end">
+      <a class="lang" href="/hi/" hreflang="hi" lang="hi"><span class="sr-only">Hindi home page: </span>हिंदी</a>
+      <a class="lang" href="/signin/">Sign in</a>
+      <a class="btn" href="/organizer">Start free</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span><b class="sr-only">Menu</b></button>
+    </div>
+  </nav>
+</header>
+<main id="main">
+  <section class="page-hero"><div class="wrap">
+    <p class="eyebrow">Enquiry &amp; estimate</p>
+    <h1>Price your event in a minute.</h1>
+    <p>Tell us about your mela, fair, fest or canteen. You see the price as you type, and you can ask for a formal quotation. We reply in English, हिंदी or मराठी.</p>
+  </div></section>
+  <div class="wrap"><div class="enq">
+    <form class="enq-form" id="enq" novalidate>
+      <fieldset>
+        <legend><span>1</span>Your event</legend>
+        <div class="fields">
+          <div class="field"><label for="f-type">Type of event</label>
+            <select id="f-type" name="event_type">
+              <option value="mela">Mela / fair / Navratri</option><option value="concert">Concert / show</option>
+              <option value="school">School event</option><option value="college">College fest</option>
+              <option value="corporate">Corporate event</option><option value="restaurant">Restaurant / canteen</option>
+              <option value="other">Something else</option>
+            </select></div>
+          <div class="field"><label for="f-name-ev">Event name <small>(optional)</small></label><input id="f-name-ev" name="event_name" maxlength="120" placeholder="Navratri Utsav 2027"></div>
+          <div class="field"><label for="f-stalls">Stalls or counters</label><input id="f-stalls" name="stalls" type="number" inputmode="numeric" min="1" max="2000" value="30" required></div>
+          <div class="field"><label for="f-foot">Visitors in total <small>(rough)</small></label><input id="f-foot" name="footfall" type="number" inputmode="numeric" min="1" max="1000000" value="5000" required></div>
+          <div class="field"><label for="f-days">Days</label><input id="f-days" name="days" type="number" inputmode="numeric" min="1" max="60" value="3" required></div>
+          <div class="field"><label for="f-date">Starts on <small>(optional)</small></label><input id="f-date" name="start_date" type="date"></div>
+          <div class="field full"><label for="f-city">City / venue <small>(optional)</small></label><input id="f-city" name="city" maxlength="80" placeholder="Thane"></div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend><span>2</span>Extras <small style="font-weight:400;font-size:15px;color:var(--muted)">(optional)</small></legend>
+        <div class="checks">
+          <div class="field"><label for="f-setup">On-ground setup days <small>(₹7,999 a day + travel; 0 for none)</small></label><input id="f-setup" name="setup_days" type="number" inputmode="numeric" min="0" max="60" value="0"><span class="hint">A Tokenwala person at your ground for setup, stall training and support.</span></div>
+          <label class="check"><input type="checkbox" name="priority"><span><b>Event-day priority line</b><small>₹1,499 per event. A direct phone line to Tokenwala support on your event day.</small></span></label>
+          <label class="check"><input type="checkbox" name="branding"><span><b>Your branding</b><small>₹1,999 per event. Your logo and colours on passes, receipts and posters.</small></span></label>
+          <div class="fields">
+            <div class="field"><label for="f-bands">NFC wristbands <small>(₹49 each, min 100)</small></label><input id="f-bands" name="bands" type="number" inputmode="numeric" min="0" max="100000" value="0"></div>
+            <div class="field"><label for="f-cards">Printed QR cards <small>(₹12 each, min 200)</small></label><input id="f-cards" name="cards" type="number" inputmode="numeric" min="0" max="100000" value="0"></div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend><span>3</span>About you</legend>
+        <div class="fields">
+          <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" maxlength="120" required></div>
+          <div class="field"><label for="f-phone">Mobile number</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="98765 43210" required></div>
+          <div class="field"><label for="f-email">Email <small>(optional)</small></label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="120"></div>
+          <div class="field"><label for="f-org">Organisation <small>(optional)</small></label><input id="f-org" name="organisation" autocomplete="organization" maxlength="120" placeholder="Utsav Samiti, school or company"></div>
+          <div class="field full"><label for="f-msg">Anything else? <small>(optional)</small></label><textarea id="f-msg" name="message" maxlength="1000" placeholder="Ground layout, ticketing, food coupons, how you collect money today…"></textarea></div>
+          <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="check full"><input type="checkbox" name="wants_quote" checked><span><b>Send me a formal quotation</b><small>Our team checks it and sends it, usually within a working day.</small></span></label>
+        </div>
+      </fieldset>
+      <button class="btn btn--lg" type="submit" id="enq-go">Send enquiry</button>
+      <p class="enq-err" id="enq-err" role="alert"></p>
+    </form>
+    <aside class="est-card" id="est" aria-live="polite">
+      <h2>Your estimate</h2>
+      <p class="est-sub" id="est-sub">Launch pricing · GST included</p>
+      <ul id="est-lines"><li><span>Working it out…</span></li></ul>
+      <div class="est-total"><span>Total (GST included)</span><b id="est-total">—</b></div>
+      <p class="est-note" id="est-note">Guests never pay Tokenwala directly. Money settles in your own account.</p>
+      <img class="tikku-peek" id="est-tikku" src="/assets/brand/tikku-happy.svg" alt="" width="96" height="96">
+    </aside>
+  </div></div>
+  <div class="wrap"><p style="margin:0 0 56px;color:var(--muted)">Already run an event with us? Chat with our team inside the app: <b>Organizer → Help &amp; support</b>. Or ask <a href="#tikku" data-tikku="organiser">Tikku</a>.</p></div>
+</main>
+<footer class="site-footer">
+  <div class="bulbs" aria-hidden="true"></div>
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <img src="/assets/brand/lockup-horizontal-on-ink.svg" alt="Tokenwala" width="180" height="34" loading="lazy">
+      <p>Event tokens and passes on your phone. Made in India for melas, fairs and canteens.</p>
+    </div>
+    <div>
+      <h2>Product</h2>
+      <ul><li><a href="/#how">How it works</a></li><li><a href="/#features">Features</a></li><li><a href="/events/">Events</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/enquiry.html">Get a price</a></li><li><a href="/organizer">Organizer sign-in</a></li></ul>
+    </div>
+    <div>
+      <h2>Company</h2>
+      <ul><li><a href="/contact.html">Contact</a></li><li><a href="/#faq">FAQ</a></li><li><a href="/hi/" lang="hi">हिंदी में पढ़ें</a></li></ul>
+    </div>
+    <div>
+      <h2>Legal</h2>
+      <ul><li><a href="/privacy.html">Privacy policy</a></li><li><a href="/terms.html">Terms of use</a></li><li><a href="/organizer-terms.html">Organizer agreement</a></li><li><a href="/stall-terms.html">Stall agreement</a></li><li><a href="/refund.html">Cancellation and refunds</a></li><li><a href="/delete-account.html">Delete your account</a></li></ul>
+    </div>
+  </div>
+  <div class="wrap footer__base">
+    <span>© <span data-year>2026</span> Tokenwala. Ek token, poora mela.</span>
+    <span>Tokenwala is software for organizers. It does not hold guest funds.</span>
+  </div>
+</footer>
+<script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/api.js" defer></script>
+<script src="/assets/js/enquiry.js" defer></script>
+<script src="/assets/js/tikku.js" defer></script>
+</body>
+</html>

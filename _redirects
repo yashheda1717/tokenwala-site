@@ -2,6 +2,7 @@
 /e/*   /e/index.html   200
 /s/*   /s/index.html   200
 /t/*   /t/index.html   200
+/q/*   /q/index.html   200
 
 # The organizer web app (/organizer) and web wallet (/w/) are the Flutter web
 # build, deployed separately. Point these at wherever it is hosted, e.g.:
