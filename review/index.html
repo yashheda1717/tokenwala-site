@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Client pack review · Tokenwala</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<style>
+  [hidden]{display:none!important}
+  body{margin:0;background:#fafafa;font:15px/1.5 Arial,Helvetica,sans-serif;color:#222}
+  main{max-width:760px;margin:0 auto;padding:16px}
+  h1{font-size:22px;margin:4px 0 8px}
+  .note{background:#FFF4E6;border-radius:10px;padding:10px 14px;margin:10px 0}
+  .note.ok{background:#E6FCF5}.note.bad{background:#FFE3E3}
+  table{border-collapse:collapse;font-size:14px;margin:8px 0}
+  td{padding:2px 12px 2px 0;vertical-align:top}td:first-child{color:#666}
+  label{display:block;margin:14px 0 4px;font-weight:bold}
+  textarea{width:100%;box-sizing:border-box;font:14px/1.45 ui-monospace,Menlo,monospace;padding:8px;border:1px solid #ccc;border-radius:8px}
+  .btns{margin:18px 0;display:flex;gap:10px;flex-wrap:wrap}
+  button{border-radius:24px;padding:12px 22px;font-size:15px;cursor:pointer}
+  #approve{background:#E8590C;color:#fff;border:0;font-weight:bold}
+  #reject{background:#fff;color:#a00;border:1px solid #a00}
+  button:disabled{opacity:.5;cursor:default}
+  .preview{border:1px solid #eee;border-radius:12px;padding:8px 16px;background:#fff}
+  .copy{font-size:13px;margin-left:8px;padding:4px 10px;border-radius:14px;border:1px solid #888;background:#fff}
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Client pack</h1>
+  <div id="msg" class="note">Loading…</div>
+  <div id="body" hidden>
+    <table id="facts"></table>
+    <label for="subject">Email subject</label><textarea id="subject" rows="2"></textarea>
+    <label for="email_intro">Email to client</label><textarea id="email_intro" rows="8"></textarea>
+    <label for="guide_md">Organiser guide (Markdown)</label><textarea id="guide_md" rows="22"></textarea>
+    <label for="advisory">WhatsApp advisory <button type="button" class="copy" id="copy">Copy</button></label>
+    <textarea id="advisory" rows="12"></textarea>
+    <div class="btns" id="btns">
+      <button id="approve" type="button">Approve &amp; send</button>
+      <button id="reject" type="button">Reject</button>
+    </div>
+    <h2 style="font-size:17px">Guide preview</h2>
+    <div class="preview" id="preview"></div>
+  </div>
+</main>
+<script src="/assets/js/review.js"></script>
+</body>
+</html>

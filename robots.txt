@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /_tools/
+Disallow: /review/
 
 Sitemap: https://tokenwala.co/sitemap.xml
