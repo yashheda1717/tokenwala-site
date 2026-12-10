@@ -163,7 +163,7 @@
     money: 'Money settles straight into <b>your own payment gateway account</b> (or your UPI ID). Tokenwala is software only, it never holds guest money.',
     offline: 'Yes. Stalls keep taking payments even when the network drops, and sync when it comes back.',
     refund: 'Leftover balance goes back to guests automatically after the event (or you can choose a counter cash refund).',
-    nfc: 'Guests without phones can use NFC wristbands or printed cards. Kids can get a family sub-pass with a daily limit.',
+    nfc: 'Guests without phones can use printed QR cards. Kids can get a family sub-pass with a daily limit.',
     lang: 'The app speaks English, हिंदी, मराठी and ગુજરાતી, including the voice alerts at stalls.',
     setup: 'Most organisers set up in an evening: create the event, add stalls (or let them join with a code), print the QR posters. We help with your first event.',
     pricing: 'Launch pricing, GST included: <b>Free</b> (1 event, up to 5 stalls), <b>Mela ₹2,999 per event</b> (up to 50 stalls), <b>Outlet ₹999 a month</b> for canteens and restaurants, <b>Pro ₹24,999 a year</b>. Each plan includes a payment volume; above it there’s a small usage fee. <a href="/pricing.html">Full pricing</a>.'
@@ -266,11 +266,6 @@
           } },
         { label: (A.priority ? '✓ ' : '') + 'Event-day priority line', go: function () { A.priority = !A.priority; you(A.priority ? 'Added' : 'Removed'); offer(opts()); } },
         { label: (A.branding ? '✓ ' : '') + 'Your branding', go: function () { A.branding = !A.branding; you(A.branding ? 'Added' : 'Removed'); offer(opts()); } },
-        { label: (A.bands ? '✓ ' : '') + 'NFC wristbands', go: function () {
-            if (A.bands) { A.bands = 0; offer(opts()); return; }
-            ask('How many wristbands? (₹49 each, minimum 100)', 'Number of wristbands', num(1, 100000, 'bands'),
-                function (t) { A.bands = toInt(t); say('Noted 👍'); offer(opts()); });
-          } },
         { label: (A.cards ? '✓ ' : '') + 'Printed QR cards', go: function () {
             if (A.cards) { A.cards = 0; offer(opts()); return; }
             ask('How many cards? (₹12 each, minimum 200)', 'Number of cards', num(1, 100000, 'cards'),
