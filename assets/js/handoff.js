@@ -50,6 +50,8 @@
     ';S.browser_fallback_url=' + encodeURIComponent(here) + ';end';
 
   $('code').textContent = pretty(code);
+  // One-off event details (JOYFUL JOURNEY 3.0, 12–13 Dec 2026). Remove after the event.
+  if (kind === 'e' && code.toUpperCase() === 'JOYFULL3' && $('event-info')) $('event-info').hidden = false;
   document.title = document.title.replace(' · ', ' ' + pretty(code) + ' · ');
   $('open-app').href = isAndroid ? intentUrl : appUrl;
   if (!isAndroid && !isIOS) $('open-app').hidden = true; // no app on desktop
