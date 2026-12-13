@@ -53,6 +53,44 @@
   // One-off event details (JOYFUL JOURNEY 3.0, 12–13 Dec 2026). Remove after the event.
   if (kind === 'e' && code.toUpperCase() === 'JOYFULL3' && $('event-info')) $('event-info').hidden = false;
   document.title = document.title.replace(' · ', ' ' + pretty(code) + ' · ');
+
+  // Wording by what the code is: a café/shop prepaid pass (outlet) or an event.
+  // Shown neutral ("Welcome") until the lookup answers, so a café never reads "mela".
+  function setText(id, t) { var el = $(id); if (el) el.textContent = t; }
+  var EVENT_COPY = {
+    title: 'You’re invited to the mela', hi: 'मेले में आपका स्वागत है',
+    lead: 'Join the event to top up and pay every stall with a scan.'
+  };
+  if (kind === 'e' && window.TW && window.TW.joinInfo) {
+    window.TW.joinInfo(code).then(function (j) {
+      if (!j || j.status !== 'completed') return;
+      if (j.kind === 'outlet') {
+        setText('join-title', 'Welcome to ' + j.name);
+        setText('join-hi', j.name + ' में आपका स्वागत है');
+        setText('join-lead', 'Get your prepaid pass: top up once, then order and pay at the counter with a scan.');
+        setText('join-label', 'Pass code');
+        setText('join-admit', 'Prepaid pass');
+        $('join-ticket').setAttribute('aria-label', 'Pass code');
+        var days = +j.pass_validity_days;
+        if (days > 0) {
+          var span = days % 365 === 0 ? (days / 365 === 1 ? '1 year' : days / 365 + ' years') : days + ' days';
+          setText('join-note', 'Your balance stays valid for ' + span + ' after each top-up.');
+          $('join-note').hidden = false;
+        }
+        document.title = j.name + ' · Prepaid pass · Tokenwala';
+      } else {
+        setText('join-title', EVENT_COPY.title);
+        setText('join-hi', EVENT_COPY.hi);
+        setText('join-lead', EVENT_COPY.lead);
+      }
+      if (j.card_art_url) {
+        var img = $('join-card');
+        img.alt = j.name;
+        img.src = j.card_art_url;
+        img.hidden = false;
+      }
+    }).catch(function () { /* keep the neutral wording */ });
+  }
   $('open-app').href = isAndroid ? intentUrl : appUrl;
   if (!isAndroid && !isIOS) $('open-app').hidden = true; // no app on desktop
   $('open-web').href = webUrl;

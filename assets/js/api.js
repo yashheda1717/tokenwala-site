@@ -38,6 +38,7 @@
     submit: function (p) { return rpc('public_enquiry_submit', { p: p }); },
     quote: function (token) { return rpc('public_quote', { p_token: token }); },
     stallInvite: function (code) { return rpc('public_stall_invite', { p_code: code }); },
+    joinInfo: function (code) { return rpc('public_join_info', { p_code: code }); },
     inr: inr,
     reason: reason
   };

@@ -552,3 +552,7 @@ body:lang(hi){font-size:18px}
   body{background:#fff}
   .qt{box-shadow:none;margin:0;max-width:none;padding:0}
 }
+
+/* /e/ join page: the pass picture (café or event card) */
+.join-card{display:block;width:100%;max-width:380px;height:auto;aspect-ratio:1600/1010;object-fit:cover;margin:6px auto 14px;border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.join-note{margin:-4px 0 12px}
