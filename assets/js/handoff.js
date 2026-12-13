@@ -94,12 +94,21 @@
   $('open-app').href = isAndroid ? intentUrl : appUrl;
   if (!isAndroid && !isIOS) $('open-app').hidden = true; // no app on desktop
   $('open-web').href = webUrl;
+  if (kind === 't') $('open-web').textContent = 'Open the menu';
 
   var status = $('status');
   function say(text, spin) {
     status.innerHTML = '';
     if (spin) { var s = document.createElement('span'); s.className = 'spinner'; s.setAttribute('aria-hidden', 'true'); status.appendChild(s); }
     status.appendChild(document.createTextNode(text));
+  }
+
+  // Table / screen QRs (seat orders, migration 102): the web wallet asks for the
+  // seat; the store apps learn that in 1.0.3. Until then these open on the web.
+  if (kind === 't') {
+    $('open-app').hidden = true;
+    say('');
+    return;
   }
 
   if (noApp) {
